@@ -1,4 +1,4 @@
-﻿#Requires -Version 5.1
+#Requires -Version 5.1
 <#
 .SYNOPSIS
     校园网 QQ / 微信图片加载缓慢修复工具 — 独立卸载与恢复默认脚本

@@ -75,8 +75,10 @@
   ```
 - **切换为 FastFail（0.0.0.0 秒回退）模式**：
   ```powershell
-  .\fix-qq-wechat.ps1 -Mode FastFail
+  # 在线一行切换（PowerShell 5.1 / 7 通用）：
+  & ([scriptblock]::Create((irm https://gh-proxy.com/https://raw.githubusercontent.com/yunyancuo/campus-tls-fix/main/fix-qq-wechat.ps1))) -Mode FastFail
   ```
+  *(若已下载仓库本地运行，建议使用 PowerShell 7 执行 `.\fix-qq-wechat.ps1 -Mode FastFail`，或在 Windows PowerShell 5.1 中先通过 `[scriptblock]::Create([IO.File]::ReadAllText(...))` 以 UTF-8 加载。)*
 - **独立卸载并恢复 QQ / 微信默认配置**：
   双击运行 **`一键恢复QQ微信默认.bat`**，或在管理员 PowerShell 中运行：
   ```powershell

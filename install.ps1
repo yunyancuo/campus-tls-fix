@@ -1,4 +1,4 @@
-﻿#Requires -Version 5.1
+#Requires -Version 5.1
 <#
 .SYNOPSIS
     某高校校园网 UU 远程 (GameViewer) TLS 握手阻断一键修复脚本（纯本地直连 · 免安装 Python）
