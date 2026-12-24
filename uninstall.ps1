@@ -1,4 +1,4 @@
-﻿#Requires -Version 5.1
+#Requires -Version 5.1
 <#
 .SYNOPSIS
     网易 UU 远程 (GameViewer) 校园网 TLS 握手阻断修复工具 — 一键卸载与恢复默认脚本

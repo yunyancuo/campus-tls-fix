@@ -1,4 +1,4 @@
-﻿#Requires -Version 5.1
+#Requires -Version 5.1
 <#
 .SYNOPSIS
     校园网 QQ / 微信图片加载缓慢 (腾讯 HTTPDNS / DoH SNI 阻断) 一键修复脚本
@@ -57,7 +57,7 @@ Write-Host "====================================================================
 if (-not $isAdmin) {
     Write-Err "修改系统 hosts 文件以接管腾讯 HTTPDNS 域名需要管理员权限！"
     Write-Warn "请右键点击「一键修复QQ微信图片缓慢.bat」选择“以管理员身份运行”，或在管理员 PowerShell 中执行本脚本。"
-    exit 1
+    return
 }
 
 # ----------------------------------------------------------------------

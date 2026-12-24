@@ -25,7 +25,8 @@ exit /b 1
 
 :Run
 echo [*] 正在执行 QQ/微信图片加载缓慢修复脚本，请稍候...
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0fix-qq-wechat.ps1"
+set "CAMPUS_TLS_SCRIPT=%~dp0fix-qq-wechat.ps1"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "[Console]::OutputEncoding=[System.Text.Encoding]::UTF8; & ([ScriptBlock]::Create([System.IO.File]::ReadAllText($env:CAMPUS_TLS_SCRIPT, [System.Text.Encoding]::UTF8)))"
 echo.
 pause
 exit /b 0
